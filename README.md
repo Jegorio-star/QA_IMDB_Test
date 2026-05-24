@@ -16,7 +16,7 @@
 3. Wait for Maven dependencies to load
 4. Run test:
 - Open `ImdbTest.java`
-- Click green ▶ Run button
+- Click green  Run button
 
 mvn test
 
