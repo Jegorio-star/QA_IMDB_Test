@@ -17,6 +17,17 @@
 4. Run test:
 - Open `ImdbTest.java`
 - Click green  Run button
+- 
+## Project Structure
+
+TestProject1/
+├── src/
+│   └── test/
+│       └── java/
+│           └── ImdbTest.java
+├── pom.xml
+├── README.md
+└── .gitignore
 
 mvn test
 
