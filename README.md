@@ -20,17 +20,10 @@
 - 
 ## Project Structure
 
-TestProject1/
-├── src/
-│   └── test/
-│       └── java/
-│           └── ImdbTest.java
-├── pom.xml
-├── README.md
-└── .gitignore
+TestProject1/src/test/java/ImdbTest.java
+
 
 mvn test
-
 
 ---
 
