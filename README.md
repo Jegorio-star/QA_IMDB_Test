@@ -14,13 +14,9 @@
 1. Install Java 21
 2. Open the project in IntelliJ IDEA
 3. Wait for Maven dependencies to load
-4. Open `ImdbTest.java`
+4. Open TestProject1/src/test/java/ImdbTest.java
 5. Click the green Run button near the test method
    
-## Project Structure
-
-TestProject1/src/test/java/ImdbTest.java
-
 
 ---
 
